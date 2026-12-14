@@ -568,7 +568,15 @@
             "width": 1920,
             "bytes": 440732
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-01-960.mp4",
+          "bytes": 900961
+        },
+        "loopMobile": {
+          "src": "media/film-loop-01-480.mp4",
+          "bytes": 261164
+        }
       },
       {
         "title": "Culture Clash, Berlin (GER)",
@@ -597,7 +605,15 @@
             "width": 1920,
             "bytes": 135344
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-02-960.mp4",
+          "bytes": 180698
+        },
+        "loopMobile": {
+          "src": "media/film-loop-02-480.mp4",
+          "bytes": 47790
+        }
       },
       {
         "title": "Enigma Code, Chiasso (CH)",
@@ -626,7 +642,15 @@
             "width": 1920,
             "bytes": 273668
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-03-960.mp4",
+          "bytes": 504244
+        },
+        "loopMobile": {
+          "src": "media/film-loop-03-480.mp4",
+          "bytes": 184689
+        }
       },
       {
         "title": "EXIT RIGHT, Ligornetto (CH)",
@@ -655,7 +679,15 @@
             "width": 1920,
             "bytes": 187174
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-04-960.mp4",
+          "bytes": 775147
+        },
+        "loopMobile": {
+          "src": "media/film-loop-04-480.mp4",
+          "bytes": 221074
+        }
       },
       {
         "title": "FACE YOSHI, Fano (IT)",
@@ -679,7 +711,15 @@
             "width": 1181,
             "bytes": 109488
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-05-960.mp4",
+          "bytes": 865882
+        },
+        "loopMobile": {
+          "src": "media/film-loop-05-480.mp4",
+          "bytes": 312306
+        }
       },
       {
         "title": "Háblame, Buenos Aires (ARG)",
@@ -708,7 +748,15 @@
             "width": 1920,
             "bytes": 406708
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-06-960.mp4",
+          "bytes": 200508
+        },
+        "loopMobile": {
+          "src": "media/film-loop-06-480.mp4",
+          "bytes": 58468
+        }
       },
       {
         "title": "Homeless, Hossegor (FR)",
@@ -737,7 +785,15 @@
             "width": 1920,
             "bytes": 663022
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-07-960.mp4",
+          "bytes": 199013
+        },
+        "loopMobile": {
+          "src": "media/film-loop-07-480.mp4",
+          "bytes": 56584
+        }
       },
       {
         "title": "LAST SUPPER, Zug (CH)",
@@ -761,7 +817,15 @@
             "width": 1181,
             "bytes": 77466
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-08-960.mp4",
+          "bytes": 150166
+        },
+        "loopMobile": {
+          "src": "media/film-loop-08-480.mp4",
+          "bytes": 49014
+        }
       },
       {
         "title": "LOST LOST, Labenne (FR)",
@@ -785,7 +849,15 @@
             "width": 1024,
             "bytes": 22020
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-09-960.mp4",
+          "bytes": 537014
+        },
+        "loopMobile": {
+          "src": "media/film-loop-09-480.mp4",
+          "bytes": 195937
+        }
       },
       {
         "title": "Occupy ORF – A feast for Yoshi + Moshi, ORF III, Vienna (AT)",
@@ -814,7 +886,15 @@
             "width": 1920,
             "bytes": 288644
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-10-960.mp4",
+          "bytes": 207407
+        },
+        "loopMobile": {
+          "src": "media/film-loop-10-480.mp4",
+          "bytes": 72343
+        }
       },
       {
         "title": "THE TOWER, Ligornetto (CH)",
@@ -843,7 +923,15 @@
             "width": 1920,
             "bytes": 44792
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-11-960.mp4",
+          "bytes": 115631
+        },
+        "loopMobile": {
+          "src": "media/film-loop-11-480.mp4",
+          "bytes": 36349
+        }
       },
       {
         "title": "YOSHI + MOSHI – Movie World Tour, Genoa (IT)",
@@ -872,7 +960,15 @@
             "width": 1920,
             "bytes": 351986
           }
-        ]
+        ],
+        "loop": {
+          "src": "media/film-loop-12-960.mp4",
+          "bytes": 877019
+        },
+        "loopMobile": {
+          "src": "media/film-loop-12-480.mp4",
+          "bytes": 313336
+        }
       }
     ]
   },

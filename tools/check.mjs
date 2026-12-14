@@ -28,9 +28,9 @@ for(const route of routes){
   }
   if(route==='pictures'&&$('[data-gallery]').length!==data.pictures.entries.length)errors.push('Gallery count does not match imported content');
   if(route==='films'){
-    if($('[data-gallery]').length!==data.films.entries.length)errors.push('Film still count does not match imported content');
-    if($('[data-film],video').length)errors.push('Film still gallery must not contain the moved performance videos');
-    $('.film-still').each((i,element)=>{
+    if($('.film-loop-card').length!==data.films.entries.length)errors.push('Film loop count does not match imported content');
+    $('.film-loop-card').each((i,element)=>{
+      if(!$(element).find('video[muted][loop][playsinline]').length)errors.push(`Film ${i+1} must be a muted inline loop`);
       if(!data.films.entries[i]?.title)errors.push(`Film still ${i+1} is missing its film title`);
       if($(element).find('.film-title').text()!==data.films.entries[i]?.title)errors.push(`Film still ${i+1} has the wrong caption`);
     });
