@@ -125,6 +125,8 @@ function showFilm(next){
   if(previous){previous.pause();previous.removeAttribute('src');previous.load();}
   const video=document.createElement('video');
   video.muted=true;video.defaultMuted=true;
+  video.loop=button.hasAttribute('data-silent-loop');
+  soundToggle.hidden=video.loop;
   video.controls=true;video.playsInline=true;video.preload='metadata';video.src=button.dataset.film;
   updateSoundToggle(video);
   video.addEventListener('volumechange',()=>updateSoundToggle(video));
@@ -223,8 +225,9 @@ const saveData=navigator.connection?.saveData;
 const observer=new IntersectionObserver(entries=>{
   entries.forEach(({target:video,isIntersecting})=>{
     if(video.dataset.loop){
-      if(isIntersecting&&!reduced.matches&&!saveData){
-        if(!video.getAttribute('src'))video.src=video.dataset.loop;
+      if(isIntersecting&&(video.closest('.film-loop-card')||(!reduced.matches&&!saveData))){
+        video.muted=true;video.defaultMuted=true;
+        if(!video.getAttribute('src'))video.src=video.dataset.loopMobile&&(innerWidth<=767||saveData)?video.dataset.loopMobile:video.dataset.loop;
         video.play().catch(()=>{});
       }else video.pause();
     }else if(isIntersecting&&video.dataset.src){video.src=video.dataset.src;delete video.dataset.src;observer.unobserve(video);}
@@ -234,6 +237,6 @@ document.querySelectorAll('video[data-loop],video[data-src]').forEach(v=>observe
 document.addEventListener('visibilitychange',()=>{
   if(document.hidden)document.querySelectorAll('video').forEach(v=>v.pause());
   else document.querySelectorAll('video[data-loop][src]').forEach(v=>{
-    const r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight&&!reduced.matches&&!saveData)v.play().catch(()=>{});
+    const r=v.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight&&(v.closest('.film-loop-card')||(!reduced.matches&&!saveData)))v.play().catch(()=>{});
   });
 });

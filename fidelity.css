@@ -45,6 +45,7 @@ h1{font-weight:800;letter-spacing:-.02em;line-height:.78}
 .performance-card h2{order:2;margin:0;padding:0;font-size:clamp(1.15rem,2vw,1.65rem);line-height:1.2;letter-spacing:.06em}
 .performance-media{order:1}
 .film-still{text-decoration:none;text-align:center}
+.sound-toggle[hidden]{display:none!important}
 .film-frame img{width:100%;aspect-ratio:1;object-fit:cover;transition:transform .45s ease}
 .film-still:hover .film-frame img,.film-still:focus-visible .film-frame img{transform:scale(1.025)}
 .film-card{background:transparent;padding:0;border:0;gap:16px;outline:1px solid transparent;outline-offset:4px;transition:outline-color .2s}
